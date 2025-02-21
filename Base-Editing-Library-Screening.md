@@ -1,0 +1,2 @@
+High-throughput studies of gene function can be achieved by using gene editing technology to introduce different types of base mutations in specific regions of genes and using them as the basis for functional screening. Creative Biogene CRISPR/Cas9 PlatformCB provides one-stop [base editing library screening](https://www.creative-biogene.com/crispr-cas9/service/base-editing-library-screening-service.html) services. This powerful and precise targeted genomic modification method enables researchers to analyze specific nucleotide-level genetic changes.
+
